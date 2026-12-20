@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 480">
+ <defs>
+  <linearGradient id="brass"><stop stop-color="#864511"/><stop offset=".26" stop-color="#d49529"/><stop offset=".44" stop-color="#fff5a2"/><stop offset=".65" stop-color="#dda139"/><stop offset=".86" stop-color="#ab570c"/><stop offset="1" stop-color="#f8cb5c"/></linearGradient>
+  <pattern id="jasmine" width="80" height="41" patternUnits="userSpaceOnUse"><path d="M40 0v41" stroke="#ad7129" stroke-width="2"/><circle cx="40" cy="5" r="4" fill="url(#brass)"/><circle cx="40" cy="18" r="4" fill="url(#brass)"/><path d="M40 22q-5 8 -11 9l8 3 3 6 3-6 8-3q-6-1-11-9" fill="#e39329"/></pattern>
+ </defs>
+ <path fill="url(#jasmine)" d="M28 0h24v388H28z"/>
+ <g fill="url(#brass)" stroke="#925016" stroke-width="1.2">
+  <circle cx="40" cy="375" r="8"/><circle cx="40" cy="391" r="5"/>
+  <path d="M9 452q11-7 12-29 1-17 19-20 18 3 19 20 1 22 12 29Z"/>
+  <path d="M26 407q10-2 14-13 4 11 14 13Q40 413 26 407M18 432h44v5H18zM7 450h66q8 6 0 9H7q-8-3 0-9Z"/>
+  <ellipse cx="40" cy="459" rx="33" ry="3" fill="#8f4a16"/><path d="M38 459h4v11h-4z"/><circle cx="40" cy="470" r="6"/>
+ </g>
+</svg>

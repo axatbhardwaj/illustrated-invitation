@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 76" fill="none" stroke="#996126" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+ <defs>
+ <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#aa6319"/><stop offset=".5" stop-color="#d89a40"/><stop offset="1" stop-color="#965117"/></linearGradient>
+ <g id="petals">
+ <path d="M80 60Q55 44 55 18Q71 24 76 41M79 60Q49 59 38 32Q53 32 60 41M76 61Q48 69 26 47Q42 47 49 51M69 63Q55 73 43 66"/>
+ <path d="M57 25Q60 41 74 53Q67 35 57 25M42 36Q52 53 69 56Q54 41 42 36" fill="url(#gold)" stroke="none"/>
+ <path d="M46 59Q29 62 19 55T7 55" stroke-width="1.1"/><circle cx="7" cy="55" r="1.6" fill="#b8782d"/><circle cx="44" cy="23" r="2" fill="#b8782d"/>
+ </g></defs>
+ <use href="#petals"/><use href="#petals" transform="translate(160) scale(-1 1)"/>
+ <path d="M80 59Q58 35 80 10Q102 35 80 59Z" fill="#fff1d2"/><path d="M80 55Q68 39 80 23Q92 39 80 55Z" stroke="none" fill="url(#gold)"/><circle cx="80" cy="4" r="2.4" fill="#ae7029"/><path d="M80 62l4 5-4 5-4-5Z" fill="#c38530"/>
+</svg>

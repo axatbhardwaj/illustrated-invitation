@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="only light">
+  <meta name="theme-color" content="#fcf6e8">
+  <meta name="robots" content="noindex, noarchive">
+  <title>Wedding invitation</title>
+  <link rel="icon" href="assets/lotus.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#itinerary" data-hi="कार्यक्रम देखें">Skip to itinerary</a>
+  <header>
+    <button id="menu" aria-haspopup="dialog" aria-controls="contents">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18M3 12h13M3 19h18"/></svg>
+      <span id="current"></span>
+    </button>
+    <div class="tools">
+      <button id="language">हिन्दी</button>
+      <button id="music" hidden aria-pressed="false">♫</button>
+      <button id="motion"></button>
+    </div>
+  </header>
+  <nav id="rail"></nav>
+  <dialog id="contents" aria-labelledby="book">
+    <form method="dialog"><button aria-label="Close / बंद करें" autofocus>×</button></form>
+    <h2 id="book" data-hi="कार्यक्रम">Contents</h2>
+    <nav></nav>
+  </dialog>
+  <noscript>Please enable JavaScript to read this invitation. निमंत्रण पढ़ने के लिए जावास्क्रिप्ट चालू करें।</noscript>
+  <main>
+    <div class="sheet is-near" data-page="invitation">
+      <div class="stationery" aria-hidden="true">
+        <img class="bouquet left" src="assets/roses0.webp" alt="">
+        <img class="bouquet right" src="assets/roses1.webp" alt="">
+        <img class="hills" src="assets/foothills.webp" alt="">
+        <img class="bell" src="assets/bell.svg" alt="">
+      </div>
+      <section id="invitation" tabindex="-1" aria-labelledby="names">
+        <img class="crest" src="assets/lotus.svg" alt="">
+        <p class="welcome" data-field="welcome"></p>
+        <h1 id="names"></h1>
+        <p class="dates"></p>
+        <a class="venue-link" href="#venue" data-field="venue"></a>
+        <a class="open" href="#welcome"><img src="assets/lotus.svg" alt="">
+          <span data-hi="निमंत्रण खोलें">Open invitation</span></a>
+      </section>
+    </div>
+    <div class="sheet" data-page="welcome">
+      <div class="stationery" aria-hidden="true"></div>
+      <section id="welcome" tabindex="-1" aria-labelledby="greeting">
+        <h2 id="greeting" data-field="greeting"></h2>
+        <p class="letter" data-field="letter"></p>
+        <p class="signature"></p>
+        <a class="jump" href="#itinerary" data-hi="पूरा कार्यक्रम">Full itinerary</a>
+      </section>
+    </div>
+    <div class="sheet" data-page="itinerary">
+      <div class="stationery" aria-hidden="true"></div>
+      <section id="itinerary" tabindex="-1" aria-labelledby="programme">
+        <img class="crest" src="assets/lotus.svg" alt="">
+        <h2 id="programme" data-hi="कार्यक्रम">Itinerary</h2>
+        <p class="print-title"></p>
+        <div id="days"></div>
+        <div class="actions">
+          <button id="print" data-hi="प्रिंट करें">Print</button>
+          <a id="calendar" download="celebration.ics" data-hi="कैलेंडर में जोड़ें">Add to calendar</a>
+        </div>
+      </section>
+    </div>
+    <div class="sheet" data-page="venue">
+      <div class="stationery" aria-hidden="true"></div>
+      <section id="venue" tabindex="-1" aria-labelledby="place">
+        <img class="crest" src="assets/lotus.svg" alt="">
+        <h2 id="place" data-field="venue"></h2>
+        <p data-field="address"></p>
+        <a id="directions" class="jump" hidden target="_blank" rel="noreferrer" data-hi="रास्ता देखें">Get directions</a>
+        <p class="closing" data-field="closing"></p>
+        <p class="signature"></p>
+        <a class="jump" href="#invitation" data-hi="निमंत्रण पर लौटें">Back to invitation</a>
+      </section>
+    </div>
+  </main>
+  <template id="chapter">
+    <div class="sheet" data-page="event">
+      <div class="stationery" aria-hidden="true"></div>
+      <section tabindex="-1">
+        <div class="painting" aria-hidden="true">
+          <img alt="" width="960" height="800">
+          <canvas width="960" height="800"></canvas>
+        </div>
+        <div class="verse">
+          <p class="day"></p>
+          <h2></h2>
+          <p class="note"></p>
+          <p class="where"></p>
+          <a class="jump next"></a>
+        </div>
+      </section>
+    </div>
+  </template>
+  <script defer src="content.js"></script>
+  <script defer src="studio.js"></script>
+  <script defer src="landscape.js"></script>
+  <script defer src="portraits.js"></script>
+  <script defer src="rituals.js"></script>
+  <script defer src="procession.js"></script>
+  <script defer src="frames.js"></script>
+  <script defer src="play.js"></script>
+  <script defer src="programme.js"></script>
+  <script defer src="reading.js"></script>
+  <script defer src="garden.js"></script>
+  <script defer src="forest.js"></script>
+</body>
+</html>

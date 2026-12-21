@@ -1,5 +1,6 @@
 // One set of content drives both editions, links, print and calendar.
 const posters = {
+  lanterns:'assets/opening-lanterns.webp',
   bhaat:'assets/opening-bhaat.webp', mehendi:'assets/opening-mehendi.webp',
   haldi:'assets/opening-haldi.webp', sagai:'assets/opening-sagai.webp',
   godh:'assets/opening-godh.webp', sangeet:'assets/opening-sangeet.webp',

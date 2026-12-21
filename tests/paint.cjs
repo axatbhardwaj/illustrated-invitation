@@ -51,8 +51,10 @@ async function check() {
     theatre.draw(canvas, duration * .37);
     const motion = difference(opening, pixels(canvas));
     assert.ok(motion > 1, id + ' looks static');
-    theatre.draw(canvas, duration);
-    assert.ok(difference(opening, pixels(canvas)) < .1, id + ' did not return to the start');
+    // At exactly duration the clock wraps to zero, hiding a broken join.
+    theatre.draw(canvas, duration - .01);
+    const seam = difference(opening, pixels(canvas));
+    assert.ok(seam < 3, id + ' abrupt loop transition ' + seam);
     console.log(id, 'poster error', error.toFixed(2), 'motion', motion.toFixed(2));
   }
   const river = context.paintDawn(createCanvas, 2.4);

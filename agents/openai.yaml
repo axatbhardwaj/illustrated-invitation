@@ -1,4 +1,4 @@
 interface:
   display_name: "Illustrated Invitation"
-  short_description: "Create a bilingual illustrated wedding website"
-  default_prompt: "Use $illustrated-invitation to create an illustrated wedding website with a scrolling programme and an offline edition."
+  short_description: "Draw looping illustrations and build bilingual invitations"
+  default_prompt: "Use $illustrated-invitation to draw an original animated scene and export it as a reusable HTML template."

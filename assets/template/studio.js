@@ -5,7 +5,7 @@ function makeTheatre(make) {
  const people=paintPeople(pen);
  const rituals=paintRituals(pen,people,scenery);
  const procession=paintProcession(pen,people,scenery);
- const scores={...rituals,...procession};
+ const scores={...rituals,...procession,...paintLanterns(pen,people,scenery)};
  let scene,opening;
  return {scores,
   load(id){pen.reset();scene=scores[id];opening=null},

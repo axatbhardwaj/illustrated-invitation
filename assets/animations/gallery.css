@@ -1,0 +1,59 @@
+* { box-sizing: border-box }
+body {
+  margin: 0;
+  background: #fcf6e8;
+  color: #233f37;
+  font: 1.15rem/1.5 Georgia, serif;
+}
+main { width: min(1120px, 91%); margin: auto; padding: 3vh 0 }
+header, figcaption { display: flex; align-items: center; justify-content: space-between; gap: 1rem }
+header { padding: .8rem 0; border-block: 1px solid #bd975d; flex-wrap: wrap }
+strong { font-size: 1.3rem; font-weight: normal }
+strong::before { content: '✳'; color: #99491e; padding-right: .55rem }
+header span, label, #source {
+  color: #844222;
+  font: 600 .75rem/1.5 system-ui, sans-serif;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+.spread {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(260px, 1fr);
+  align-items: center;
+  gap: 7%;
+  margin: clamp(24px, 6vh, 68px) 0;
+}
+figure { margin: 0; min-width: 0 }
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  outline: 1px solid #be9047;
+  outline-offset: 4px;
+  box-shadow: 0 14px 30px #4f32141c;
+}
+figcaption { padding-top: 1.6rem; font: .85rem system-ui; font-variant-numeric: tabular-nums }
+button, select { font: 600 .94rem system-ui; cursor: pointer; min-height: 44px }
+button { border: none; background: #23483e; color: #fff6da; padding: .6rem 1rem; border-radius: 6px }
+button:hover { background: #733328 }
+#motion { min-width: 5.2rem }
+#time { white-space: nowrap }
+input { accent-color: #853b26; min-width: 0; flex: 1; height: 44px; cursor: pointer }
+select { width: 100%; margin-top: .5rem; border: 1px solid #997847; background: #fffaf0; color: inherit; padding: .6rem }
+h1 { font-weight: normal; font-size: clamp(2.4rem, 5vw, 4.5rem); line-height: 1.04; letter-spacing: -.04em; margin: .55em 0 .25em; overflow-wrap: anywhere }
+p { margin: .75rem 0 1.5rem }
+#source { font: .86rem/1.5 monospace; letter-spacing: 0; text-transform: none; overflow-wrap: anywhere }
+:focus-visible { outline: 3px solid #ad5425; outline-offset: 3px }
+@media (max-width: 760px) {
+  .spread { display: flex; flex-direction: column; align-items: stretch; gap: 1rem }
+  section { display: contents }
+  label, select { order: -1 }
+  select { margin: -.65rem 0 .65rem }
+  h1, p { margin: 0 }
+  figcaption { gap: .6rem }
+  header { gap: .3rem }
+  main { padding: 1rem 0 2rem }
+}
+body[data-scene] :is(label, select, header, section) { display: none }
+body[data-scene] main { width: min(94%, 960px); padding-top: 8px }
+body[data-scene] .spread { display: block; margin: 0 }

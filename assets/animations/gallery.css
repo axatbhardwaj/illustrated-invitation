@@ -9,7 +9,7 @@ main { width: min(1120px, 91%); margin: auto; padding: 3vh 0 }
 header, figcaption { display: flex; align-items: center; justify-content: space-between; gap: 1rem }
 header { padding: .8rem 0; border-block: 1px solid #bd975d; flex-wrap: wrap }
 strong { font-size: 1.3rem; font-weight: normal }
-strong::before { content: '✳'; color: #99491e; padding-right: .55rem }
+strong::before { content: '❖'; color: #99491e; padding-right: .55rem }
 header span, label, #source {
   color: #844222;
   font: 600 .75rem/1.5 system-ui, sans-serif;
@@ -55,5 +55,6 @@ p { margin: .75rem 0 1.5rem }
   main { padding: 1rem 0 2rem }
 }
 body[data-scene] :is(label, select, header, section) { display: none }
-body[data-scene] main { width: min(94%, 960px); padding-top: 8px }
+body[data-scene] main { width: min(94%, 960px, max(240px, calc(120svh - 112px))); padding-top: 8px }
 body[data-scene] .spread { display: block; margin: 0 }
+body[data-scene="dawn"] main { width: min(94%, 960px, max(240px, calc(240svh - 224px))) }

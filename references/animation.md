@@ -55,7 +55,7 @@ function paintLanterns(p) {
 }
 ```
 
-Open the gallery at `#lanterns`. Update the study title and description when replacing the subject. **Save opening frame** always captures second zero. Copy the PNG to the site's assets folder and point the corresponding literal path in [programme.js](../assets/template/programme.js) to it. Remove unused artwork from the delivered copy. Rebuild offline files after editing.
+Open the gallery at `#lanterns`. Update the study title and description when replacing the subject. **Save opening frame** always captures second zero. Copy the PNG to the site's assets folder and point the corresponding literal path in [programme.js](../assets/template/programme.js) to it. Keep every file referenced by the poster registry, even for events omitted from the programme. To retire a scene, remove its registry entry and all event references before deleting the file. Rebuild offline files after editing.
 
 ## Drawing contract
 
@@ -72,4 +72,4 @@ Open the gallery at `#lanterns`. Update the study title and description when rep
 2. Add a unique lowercase option with a matching `data-file` in [the gallery](../assets/animations/index.html) and describe the action in [gallery.js](../assets/animations/gallery.js). Export filenames derive from option values. Keep the option format used by the existing entries.
 3. For an invitation scene, save its opening image, add its literal path to `posters` in `programme.js`, select a paused time in [play.js](../assets/template/play.js), and set an event's `art` in [content.js](../assets/template/content.js). Give the event its own stable ID.
 4. Compare the poster to the first painted frame and scrub through the wrap, pause, tab hiding, reduced motion and a rapid section change. Verify the standalone HTML with the original folder unavailable. Keep names and event data out of reusable artwork.
-5. For automated checks, update the expected count in [paint.cjs](../tests/paint.cjs) when adding a slot. With Node and `@napi-rs/canvas` available, run `node tests/paint.cjs`. It checks motion, poster similarity, the return to time zero, and worker parity for the starter.
+5. For automated checks, update the expected count in [paint.cjs](../tests/paint.cjs) when adding a slot. With Node and `@napi-rs/canvas` available, run `node tests/paint.cjs`. It checks motion, poster similarity, the frame 10 ms before each invitation loop restarts, and worker parity for the starter.

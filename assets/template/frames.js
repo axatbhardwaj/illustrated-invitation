@@ -31,7 +31,7 @@ function renderFrames(){
 function filmWorker(){
  if(typeof Worker==='undefined'||typeof OffscreenCanvas==='undefined')return null;
  const source=[makeTheatre,createStudio,paintLandscape,paintPeople,paintRituals,
-   paintProcession,filmFrames,renderFrames].join('\n')+'\nrenderFrames();';
+   paintProcession,paintLanterns,filmFrames,renderFrames].join('\n')+'\nrenderFrames();';
  let url;
  try{
    url=URL.createObjectURL(new Blob([source],{type:'text/javascript'}));

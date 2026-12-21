@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="only light">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Illustrated Invitation · Motion studies</title>
+  <link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+  <main>
+    <header>
+      <strong>Illustrated Invitation</strong>
+      <span>Motion studies</span>
+    </header>
+    <div class="spread">
+      <figure>
+        <canvas width="960" height="800" aria-labelledby="title" aria-describedby="description"></canvas>
+        <figcaption>
+          <button id="motion" type="button">Play</button>
+          <input type="range" min="0" max="8" step="0.01" value="0" aria-label="Time in seconds">
+          <span id="time"></span>
+        </figcaption>
+      </figure>
+      <section>
+        <label for="picker">Choose a study</label>
+        <select id="picker">
+          <optgroup label="Light and nature">
+            <option value="lanterns" data-file="lanterns">Lantern garden</option>
+            <option value="dawn" data-file="dawn">River at dawn</option>
+          </optgroup>
+          <optgroup label="Ceremonies">
+            <option value="bhaat" data-file="rituals">Bhaat</option>
+            <option value="mehendi" data-file="rituals">Mehendi</option>
+            <option value="haldi" data-file="rituals">Haldi</option>
+            <option value="sagai" data-file="rituals">Sagai</option>
+            <option value="godh" data-file="rituals">Godh</option>
+            <option value="sangeet" data-file="rituals">Sangeet</option>
+            <option value="ghudchadhi" data-file="procession">Ghudchadhi</option>
+            <option value="aarta" data-file="procession">Aarta</option>
+            <option value="jaimala" data-file="procession">Jaimala</option>
+            <option value="phere" data-file="procession">Phere</option>
+          </optgroup>
+        </select>
+        <h1 id="title"></h1>
+        <p id="description"></p>
+        <p id="source"></p>
+        <button id="poster" type="button">Save opening frame ↓</button>
+      </section>
+    </div>
+    <noscript>Enable JavaScript to play the illustrations.</noscript>
+  </main>
+  <script src="../template/studio.js"></script>
+  <script src="../template/landscape.js"></script>
+  <script src="../template/portraits.js"></script>
+  <script src="../template/rituals.js"></script>
+  <script src="../template/procession.js"></script>
+  <script src="../template/lanterns.js"></script>
+  <script src="dawn.js"></script>
+  <script src="gallery.js"></script>
+</body>
+</html>

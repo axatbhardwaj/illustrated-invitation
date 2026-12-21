@@ -1,11 +1,19 @@
 ---
 name: illustrated-invitation
-description: Create or adapt illustrated, scrollable wedding and celebration websites with animated ceremony scenes, bilingual invitations, event navigation, a printable schedule and an offline HTML edition. Use for digital wedding cards, multi-day programmes and storybook event microsites.
+description: Draw and animate original Canvas illustrations, build reusable looping scenes and standalone HTML players, or create illustrated, scrollable wedding and celebration websites with animated ceremony scenes, bilingual invitations, event navigation, a printable schedule and an offline HTML edition. Use for animation templates, character gestures, landscapes, digital wedding cards, multi-day programmes and storybook event microsites.
 ---
 
 # Illustrated invitation
 
 Start with the runnable [template](assets/template/index.html). It opens directly in a modern browser. All sample hosts, dates, places and copy are fictional.
+
+## Create or share an animation
+
+For animation requests, start with the [drawing guide](references/animation.md) and [playable gallery](assets/animations/index.html). Work in a copy of the repository to keep gallery and painter paths together. For a scene alone, skip invitation setup.
+
+- Choose the closest movement from the twelve studies. For original work, draw a new subject in the [lantern starter](assets/template/lanterns.js) or adapt the panoramic [river](assets/animations/dawn.js). The guide includes a complete flower and ripple exercise.
+- Plan poses and timing, draw separate shapes, then animate joints, contact points and secondary motion. Keep the painter deterministic and independent of the DOM. Check motion at several times, the join, and the still frame.
+- Run `python3 scripts/animations.py /path/to/new-folder` from the repository root. Share the chosen scene's HTML for a single animation, or the generated index for the gallery. Both work independently. For editable templates include the source and drawing guide. Only share drawings approved for the audience.
 
 ## Start a project
 
@@ -30,7 +38,7 @@ The first command copies the website. The optional second command embeds the edi
 
 Use the two names and a short welcome as the cover's focal point. Pair each ceremony with a concise invitation, time, place and a matching picture. The forest letter separates the cover from the programme. Adjust colour, paper, fonts and illustration scale in [style.css](assets/template/style.css). Keep meaningful text selectable. Test long names and translated copy at narrow widths.
 
-The [scene registry](assets/template/programme.js) provides `bhaat`, `mehendi`, `haldi`, `sagai`, `godh`, `sangeet`, `ghudchadhi`, `aarta`, `jaimala` and `phere`. The figures are stylized illustrations. For a different celebration replace unrelated artwork and change the cover wording, static page title and menu terms. A new animated scene needs a matching painter and 960 × 800 opening image. For static artwork use the image alone and omit its canvas and playback call.
+The [scene registry](assets/template/programme.js) provides `lanterns`, `bhaat`, `mehendi`, `haldi`, `sagai`, `godh`, `sangeet`, `ghudchadhi`, `aarta`, `jaimala` and `phere`. The figures are stylized illustrations. For a different celebration replace unrelated artwork and change the cover wording, static page title and menu terms. A new animated scene needs a matching painter and 960 × 800 opening image. For static artwork use the image alone and omit its canvas and playback call.
 
 Preserve native touch, wheel and keyboard movement. Keep the header stationary and the current section visible in the rail or drawer. During scroll, defer costly canvas drawing until movement settles. Leave the cover and shared welcome SVG definitions ready so Home can paint immediately. Respect reduced motion, manual pause and dialog focus.
 

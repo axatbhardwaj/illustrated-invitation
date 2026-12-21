@@ -57,7 +57,7 @@ function projectWedding(canvas) {
    buffer.width=width;buffer.height=height;return buffer;
  });
  const still={haldi:2.1,mehendi:9.6,bhaat:3,sagai:9.8,godh:5.7,sangeet:1.9,
-   ghudchadhi:2.1,aarta:3.2,jaimala:11.5,phere:6.85};
+   ghudchadhi:2.1,aarta:3.2,jaimala:11.5,phere:6.85,lanterns:1.5};
  let id='',elapsed=0,request=0,stopped=true,scrolling=false;
  const clock=weddingClock(navigator.connection?.saveData);
  const poses=new WeakMap();
